@@ -23,7 +23,7 @@
       <tr>
         <td>2</td>
         <td>Shrinidhi Shendge</td>
-        <td>2023</td>
+        <td>2035</td>
         <td>01FE25BEC461</td>
         <td>01fe25bec461@kletech.ac.in</td>
       </tr>
